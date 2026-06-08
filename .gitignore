@@ -1,0 +1,27 @@
+# Build
+build/
+cmake-build-*/
+
+# IDE
+.vs/
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.userosscache
+*.userprefs
+
+# NuGet
+packages/
+*.nupkg
+
+# Windows
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+
+# Misc
+*.log
+*.tmp
